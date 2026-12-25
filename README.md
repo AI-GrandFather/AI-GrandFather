@@ -1,16 +1,10 @@
 # Mian Muhammad Athar
 
-Independent software engineer building iOS apps, B2B workflow automation, and developer tools for people who ship apps and games.
+Independent software engineer building iOS apps, B2B workflow automation, and open-source developer tools.
 
 [atharbuilds.com](https://atharbuilds.com) · [athar@atharbuilds.com](mailto:athar@atharbuilds.com)
 
 ---
-
-## Play with it
-
-**[levelsmith](https://github.com/AI-GrandFather/levelsmith)** generates puzzle levels that are always solvable, with a solution and a difficulty score for each one. **[Try it in your browser](https://ai-grandfather.github.io/levelsmith/)**
-
-[![An unblock puzzle in levelsmith](https://raw.githubusercontent.com/AI-GrandFather/levelsmith/main/docs/playground.png)](https://ai-grandfather.github.io/levelsmith/)
 
 ## Command-line tools
 
@@ -54,4 +48,5 @@ All MIT licensed, for Node.js 20 or newer. Each one runs without cloning: `npx g
 | [**apk-ipa-xray**](https://github.com/AI-GrandFather/apk-ipa-xray) | iOS `.ipa` & Android `.apk` binary inspector, SDK fingerprinter, secret scanner, and Apple `PrivacyInfo.xcprivacy` auditor. | [![CI](https://github.com/AI-GrandFather/apk-ipa-xray/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/apk-ipa-xray/actions/workflows/ci.yml) |
 | [**gamecraft-studio**](https://github.com/AI-GrandFather/gamecraft-studio) | Local-first indie game design, Monte Carlo economy simulator, and LiveOps balance engine (CLI + web studio). | [![CI](https://github.com/AI-GrandFather/gamecraft-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/gamecraft-studio/actions/workflows/ci.yml) |
 | [**shader-math-forge**](https://github.com/AI-GrandFather/shader-math-forge) | WebGL2/GLSL ES 3.00 shader linter, mobile GPU cost profiler, procedural PBR texture baker, and hot-reload playground. | [![CI](https://github.com/AI-GrandFather/shader-math-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/shader-math-forge/actions/workflows/ci.yml) |
+| [**levelsmith**](https://github.com/AI-GrandFather/levelsmith) | Puzzle level generator, solver and difficulty grader for game developers. [Try it in your browser](https://ai-grandfather.github.io/levelsmith/). | [![CI](https://github.com/AI-GrandFather/levelsmith/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/levelsmith/actions/workflows/ci.yml) |
 | [**sprite-atlas-forge**](https://github.com/AI-GrandFather/sprite-atlas-forge) | 2D sprite sheet & texture atlas packer with pure-Node PNG codec, MaxRects bin-packing, and Unity/Godot/Phaser/PixiJS/CSS exporters. | [![CI](https://github.com/AI-GrandFather/sprite-atlas-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/sprite-atlas-forge/actions/workflows/ci.yml) |
