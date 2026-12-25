@@ -6,6 +6,11 @@ Independent software engineer building iOS apps, B2B workflow automation, and op
 
 ---
 
+## Start here
+
+- **[storeproof](https://github.com/AI-GrandFather/storeproof)** finds what would get your app rejected by the App Store or Google Play, before you submit it.
+- **[agentundo](https://github.com/AI-GrandFather/agentundo)** undoes what an AI coding agent did to your files, including shell commands like `rm`.
+
 ## Command-line tools
 
 All MIT licensed, for Node.js 20 or newer. Each one runs without cloning: `npx github:AI-GrandFather/<name>`.
