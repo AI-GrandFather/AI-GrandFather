@@ -12,6 +12,7 @@ Free, open source, and they run in your browser or your own account. Your files 
 | :--- | :--- |
 | [**rfp-forge**](https://github.com/AI-GrandFather/rfp-forge) | Turns an RFP into an Excel checklist of every requirement, with page numbers. [Try it](https://ai-grandfather.github.io/rfp-forge/) |
 | [**cashpulse**](https://github.com/AI-GrandFather/cashpulse) | Turns a list of unpaid invoices into polite follow-up emails, one per customer. [Try it](https://ai-grandfather.github.io/cashpulse/) |
+| [**paid-twice**](https://github.com/AI-GrandFather/paid-twice) | Finds the bills you paid twice, even with a typo or another vendor name. [Try it](https://ai-grandfather.github.io/paid-twice/) |
 | [**quote-followup**](https://github.com/AI-GrandFather/quote-followup) | Turns quotes that never got an answer into polite follow-ups, by email or text. [Try it](https://ai-grandfather.github.io/quote-followup/) |
 | [**missed-call-textback**](https://github.com/AI-GrandFather/missed-call-textback) | Texts back every missed call, from your own Twilio number. No server. [Try it](https://ai-grandfather.github.io/missed-call-textback/) |
 | [**n8n-checkup**](https://github.com/AI-GrandFather/n8n-checkup) | Tells you what will go wrong in an n8n workflow, and how to fix it. [Try it](https://ai-grandfather.github.io/n8n-checkup/) |
