@@ -1,57 +1,71 @@
 # Mian Muhammad Athar
 
-Independent software engineer building iOS apps, B2B workflow automation, and open-source developer tools.
+I build tools that take over boring work: for small businesses, for developers, and as apps on the App Store.
 
 [atharbuilds.com](https://atharbuilds.com) · [athar@atharbuilds.com](mailto:athar@atharbuilds.com)
 
----
+## For your business
 
-## Start here
+Free, open source, and they run in your browser or your own account. Your files are never uploaded to me.
+
+| Tool | What it does |
+| :--- | :--- |
+| [**rfp-forge**](https://github.com/AI-GrandFather/rfp-forge) | Turns an RFP into an Excel checklist of every requirement, with page numbers. [Try it](https://ai-grandfather.github.io/rfp-forge/) |
+| [**cashpulse**](https://github.com/AI-GrandFather/cashpulse) | Turns a list of unpaid invoices into polite follow-up emails, one per customer. [Try it](https://ai-grandfather.github.io/cashpulse/) |
+| [**missed-call-textback**](https://github.com/AI-GrandFather/missed-call-textback) | Texts back every missed call, from your own Twilio number. No server. [Try it](https://ai-grandfather.github.io/missed-call-textback/) |
+
+Want one set up and fitted to how you work? I do that for a fixed price: [atharbuilds.com](https://atharbuilds.com).
+
+## For developers
+
+Start with these two:
 
 - **[storeproof](https://github.com/AI-GrandFather/storeproof)** finds what would get your app rejected by the App Store or Google Play, before you submit it.
 - **[agentundo](https://github.com/AI-GrandFather/agentundo)** undoes what an AI coding agent did to your files, including shell commands like `rm`.
 
-## Command-line tools
+All of them are MIT licensed command-line tools for Node.js. Run any of them without installing: `npx github:AI-GrandFather/<name>`.
 
-All MIT licensed, for Node.js 20 or newer. Each one runs without cloning: `npx github:AI-GrandFather/<name>`.
+### AI and security
 
-### AI & Security
+| Tool | What it does |
+| :--- | :--- |
+| [**mcp-sandbox-inspector**](https://github.com/AI-GrandFather/mcp-sandbox-inspector) | Test and debug MCP servers: call their tools, count their tokens and catch changes. |
+| [**llm-prompt-diff**](https://github.com/AI-GrandFather/llm-prompt-diff) | Test LLM prompts like code: compare versions, catch regressions and replay saved answers for free. |
+| [**regex-dos-auditor**](https://github.com/AI-GrandFather/regex-dos-auditor) | Find regular expressions in your code that an attacker could use to freeze it. |
+| [**jwt-oauth-lab**](https://github.com/AI-GrandFather/jwt-oauth-lab) | Decode and verify JWTs, and check OAuth setups for security mistakes, offline. |
+| [**env-vault-doctor**](https://github.com/AI-GrandFather/env-vault-doctor) | Find leaked secrets in .env files, check them against a schema, and keep them encrypted in Git. |
 
-| Tool | What it does | CI |
-| :--- | :--- | :---: |
-| [**mcp-sandbox-inspector**](https://github.com/AI-GrandFather/mcp-sandbox-inspector) | MCP server debugger, token profiler, golden snapshot tester, and security fuzzer. | [![CI](https://github.com/AI-GrandFather/mcp-sandbox-inspector/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/mcp-sandbox-inspector/actions/workflows/ci.yml) |
-| [**llm-prompt-diff**](https://github.com/AI-GrandFather/llm-prompt-diff) | Git-native LLM prompt & agent regression runner with $0 offline VCR cassette replay and HTML diff reports. | [![CI](https://github.com/AI-GrandFather/llm-prompt-diff/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/llm-prompt-diff/actions/workflows/ci.yml) |
-| [**regex-dos-auditor**](https://github.com/AI-GrandFather/regex-dos-auditor) | ReDoS static analyzer, step-bounded backtracking VM, and adversarial witness synthesizer. | [![CI](https://github.com/AI-GrandFather/regex-dos-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/regex-dos-auditor/actions/workflows/ci.yml) |
-| [**jwt-oauth-lab**](https://github.com/AI-GrandFather/jwt-oauth-lab) | JWT/JWS cryptography toolkit, OAuth 2.1 & OIDC security auditor, PKCE/JWKS generator, and SARIF reporter. | [![CI](https://github.com/AI-GrandFather/jwt-oauth-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/jwt-oauth-lab/actions/workflows/ci.yml) |
-| [**env-vault-doctor**](https://github.com/AI-GrandFather/env-vault-doctor) | `.env` secret leak scanner, `.env.schema` validator, drift detector, and AES-256-GCM Git secrets vault. | [![CI](https://github.com/AI-GrandFather/env-vault-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/env-vault-doctor/actions/workflows/ci.yml) |
+### Servers and builds
 
-### DevOps & Infra
+| Tool | What it does |
+| :--- | :--- |
+| [**dockerfile-xray**](https://github.com/AI-GrandFather/dockerfile-xray) | Check Dockerfiles and compose files for security problems, slow builds and wasted space. |
+| [**bundle-bloat-detective**](https://github.com/AI-GrandFather/bundle-bloat-detective) | Find duplicate packages, risky licenses and look-alike names in an npm, yarn or pnpm lockfile. |
+| [**cron-chaos-lab**](https://github.com/AI-GrandFather/cron-chaos-lab) | Check cron schedules for clock-change surprises, overlaps and jobs that never run. |
+| [**api-contract-fuzzer**](https://github.com/AI-GrandFather/api-contract-fuzzer) | Find breaking changes in an OpenAPI file, test your API against it, and run a mock server. |
+| [**wirepeek**](https://github.com/AI-GrandFather/wirepeek) | Watch, replay and document the HTTP and WebSocket traffic of your local app. |
 
-| Tool | What it does | CI |
-| :--- | :--- | :---: |
-| [**dockerfile-xray**](https://github.com/AI-GrandFather/dockerfile-xray) | Dockerfile & compose security auditor, layer bloat estimator, cache-bust detector, and auto-hardener. | [![CI](https://github.com/AI-GrandFather/dockerfile-xray/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/dockerfile-xray/actions/workflows/ci.yml) |
-| [**bundle-bloat-detective**](https://github.com/AI-GrandFather/bundle-bloat-detective) | JS/TS/Node dependency graph, duplicate bloat analyzer, SPDX license auditor, typosquat scanner, and CycloneDX 1.5 SBOM generator. | [![CI](https://github.com/AI-GrandFather/bundle-bloat-detective/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/bundle-bloat-detective/actions/workflows/ci.yml) |
-| [**cron-chaos-lab**](https://github.com/AI-GrandFather/cron-chaos-lab) | Cron expression debugger, English translator, IANA timezone/DST ghost-run auditor, and SVG Gantt timeline generator. | [![CI](https://github.com/AI-GrandFather/cron-chaos-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/cron-chaos-lab/actions/workflows/ci.yml) |
-| [**api-contract-fuzzer**](https://github.com/AI-GrandFather/api-contract-fuzzer) | OpenAPI 3.0/3.1 breaking-change detector, deterministic offline mock server, and stateful contract fuzzer. | [![CI](https://github.com/AI-GrandFather/api-contract-fuzzer/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/api-contract-fuzzer/actions/workflows/ci.yml) |
-| [**wirepeek**](https://github.com/AI-GrandFather/wirepeek) | Zero-config local HTTP/WebSocket traffic inspector, replay proxy, and OpenAPI 3.1 + TypeScript type generator. | [![CI](https://github.com/AI-GrandFather/wirepeek/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/wirepeek/actions/workflows/ci.yml) |
+### Data and debugging
 
-### Data & Debugging
+| Tool | What it does |
+| :--- | :--- |
+| [**sqlite-time-machine**](https://github.com/AI-GrandFather/sqlite-time-machine) | Compare two SQLite databases, write the migration, and take snapshots you can go back to. |
+| [**csv-schema-inferrer**](https://github.com/AI-GrandFather/csv-schema-inferrer) | Turn a CSV or JSONL file into a database table, TypeScript types or JSON Schema. |
+| [**log-forensics-cli**](https://github.com/AI-GrandFather/log-forensics-cli) | Group similar log lines, spot unusual ones and follow one request through your logs. |
+| [**perf-flame-diff**](https://github.com/AI-GrandFather/perf-flame-diff) | Compare two CPU profiles and see what got slower, as a flame graph. |
+| [**git-archaeologist**](https://github.com/AI-GrandFather/git-archaeologist) | See which files in a Git repository are risky: changed often, complex, or known by one person. |
+| [**binary-struct-lab**](https://github.com/AI-GrandFather/binary-struct-lab) | Describe a binary file format once, then read it, compare files and generate parsers. |
 
-| Tool | What it does | CI |
-| :--- | :--- | :---: |
-| [**sqlite-time-machine**](https://github.com/AI-GrandFather/sqlite-time-machine) | SQLite schema & row diff engine, migration generator, index advisor, Git-style snapshots, and PII anonymizer. | [![CI](https://github.com/AI-GrandFather/sqlite-time-machine/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/sqlite-time-machine/actions/workflows/ci.yml) |
-| [**csv-schema-inferrer**](https://github.com/AI-GrandFather/csv-schema-inferrer) | Streaming CSV/TSV/JSONL schema inference, anomaly hunter, and codegen (PostgreSQL, SQLite, DuckDB, TS, Zod, JSON Schema). | [![CI](https://github.com/AI-GrandFather/csv-schema-inferrer/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/csv-schema-inferrer/actions/workflows/ci.yml) |
-| [**log-forensics-cli**](https://github.com/AI-GrandFather/log-forensics-cli) | Streaming log forensics with Drain template clustering, Z-score/EWMA anomaly detection, trace reconstruction, and HTML postmortems. | [![CI](https://github.com/AI-GrandFather/log-forensics-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/log-forensics-cli/actions/workflows/ci.yml) |
-| [**perf-flame-diff**](https://github.com/AI-GrandFather/perf-flame-diff) | Differential flamegraph generator, multi-format CPU profile parser (V8, folded stacks, Speedscope), and CI regression gate. | [![CI](https://github.com/AI-GrandFather/perf-flame-diff/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/perf-flame-diff/actions/workflows/ci.yml) |
-| [**git-archaeologist**](https://github.com/AI-GrandFather/git-archaeologist) | Git repository forensics: hotspots, temporal coupling, time-decayed bus factor, and interactive HTML dashboard. | [![CI](https://github.com/AI-GrandFather/git-archaeologist/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/git-archaeologist/actions/workflows/ci.yml) |
-| [**binary-struct-lab**](https://github.com/AI-GrandFather/binary-struct-lab) | Declarative binary format workbench, hex-to-AST dissector, semantic binary diff, and parser codegen (TS, Python, C). | [![CI](https://github.com/AI-GrandFather/binary-struct-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/binary-struct-lab/actions/workflows/ci.yml) |
+### Apps and games
 
-### Mobile & Game Dev
+| Tool | What it does |
+| :--- | :--- |
+| [**apk-ipa-xray**](https://github.com/AI-GrandFather/apk-ipa-xray) | See what is inside an iOS .ipa or Android .apk: SDKs, leaked keys and missing privacy files. |
+| [**levelsmith**](https://github.com/AI-GrandFather/levelsmith) | Generate, solve and grade puzzle levels. [Try it](https://ai-grandfather.github.io/levelsmith/) |
+| [**sprite-atlas-forge**](https://github.com/AI-GrandFather/sprite-atlas-forge) | Pack images into a sprite sheet for Unity, Godot, Phaser, PixiJS or CSS. |
+| [**shader-math-forge**](https://github.com/AI-GrandFather/shader-math-forge) | Check WebGL shaders for mistakes and for how heavy they are on phones. |
+| [**gamecraft-studio**](https://github.com/AI-GrandFather/gamecraft-studio) | Plan and simulate a game's economy on your own computer. |
 
-| Tool | What it does | CI |
-| :--- | :--- | :---: |
-| [**apk-ipa-xray**](https://github.com/AI-GrandFather/apk-ipa-xray) | iOS `.ipa` & Android `.apk` binary inspector, SDK fingerprinter, secret scanner, and Apple `PrivacyInfo.xcprivacy` auditor. | [![CI](https://github.com/AI-GrandFather/apk-ipa-xray/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/apk-ipa-xray/actions/workflows/ci.yml) |
-| [**gamecraft-studio**](https://github.com/AI-GrandFather/gamecraft-studio) | Local-first indie game design, Monte Carlo economy simulator, and LiveOps balance engine (CLI + web studio). | [![CI](https://github.com/AI-GrandFather/gamecraft-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/gamecraft-studio/actions/workflows/ci.yml) |
-| [**shader-math-forge**](https://github.com/AI-GrandFather/shader-math-forge) | WebGL2/GLSL ES 3.00 shader linter, mobile GPU cost profiler, procedural PBR texture baker, and hot-reload playground. | [![CI](https://github.com/AI-GrandFather/shader-math-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/shader-math-forge/actions/workflows/ci.yml) |
-| [**levelsmith**](https://github.com/AI-GrandFather/levelsmith) | Puzzle level generator, solver and difficulty grader for game developers. [Try it in your browser](https://ai-grandfather.github.io/levelsmith/). | [![CI](https://github.com/AI-GrandFather/levelsmith/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/levelsmith/actions/workflows/ci.yml) |
-| [**sprite-atlas-forge**](https://github.com/AI-GrandFather/sprite-atlas-forge) | 2D sprite sheet & texture atlas packer with pure-Node PNG codec, MaxRects bin-packing, and Unity/Godot/Phaser/PixiJS/CSS exporters. | [![CI](https://github.com/AI-GrandFather/sprite-atlas-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/sprite-atlas-forge/actions/workflows/ci.yml) |
+## Found a bug, or want something added?
+
+Open an issue in that tool's repository, or write to [athar@atharbuilds.com](mailto:athar@atharbuilds.com). I read all of them.
